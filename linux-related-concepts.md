@@ -1,10 +1,10 @@
-* kmemleak subsystem 
+# Detect Memory Leak
+* use kmemleak subsystem 
 1. enable kmemleak module
 1. insert kmemleak module to test
+
+# Memory Allocate
 * kmalloc don't guarantee physical continuous memory
-*  
-* preemptive scheduling 
-* disabled
 * dma buffer: use alloc_pages_exact
 * reserved pages
 * config_kmemcheck=y
