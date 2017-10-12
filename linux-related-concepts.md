@@ -13,8 +13,13 @@
 * irq, non-irq context
 * kernel lock
 
-* bh:
+# bottom half:
 * workq --> non-irq context
 * tasklet --> irq context
 
 * execute_in_process_context
+
+
+# preempt
+* need to have different priority for each process
+* support multi-processor and SMP to increase performance
